@@ -14,7 +14,7 @@ processor.pdf_cv.arg=-q
 processor.pdf_cv.arg=-dNOPAUSE
 processor.pdf_cv.arg=-r188
 processor.pdf_cv.arg=-sDEVICE\=tiff24nc
-# processor.pdf_cv.arg=-sCompression\=lzw
+processor.pdf_cv.arg=-sCompression\=lzw
 
 Komprese je možná pouze v případě že není používán kakadu, nebo je používána verze kakadu podporující komprimované .tiff soubory.
 
