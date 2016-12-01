@@ -23,3 +23,5 @@ do adresáře /usr/ghost je třeba umístit ghostscript [zde](https://github-clo
 
 
 
+
+
