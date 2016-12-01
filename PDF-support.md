@@ -20,6 +20,11 @@ Komprese (poslední řádek konfigurace) je možná pouze v případě že není
 
 do adresáře /usr/ghost je třeba umístit ghostscript ([link](http://www.ghostscript.com/download/gsdnld.html)) a přejmenovat jej na gs, případně změnit jeho název k .cfg souboru.
 
+Známé chyby/nedostatky:
+
+* Při změně nastavení parametrů ghostscriptu se vyskytoval problém při použití bitové hloubky 4 bitů pomocí "tiff12nc".
+* Vícestránkové pdf soubory jsou zatím pouze převáděny na vícestránkové .tiff soubory a není řešena kompatibilita s dalšími komponentami. Je nutné nejdříve vyřešit pravidlo vytváření jmen nových souborů v případě rozkládání pdf: počet .tiff souborů = počet stran pdf
+
 
 
 
