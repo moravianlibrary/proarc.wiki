@@ -18,7 +18,7 @@ proarc.cfg :
 
 Komprese (poslední řádek konfigurace) je možná pouze v případě že není používán kakadu, nebo je používána verze kakadu podporující komprimované .tiff soubory.
 
-do adresáře /usr/ghost je třeba umístit ghostscript [zde](http://www.ghostscript.com/download/gsdnld.html) a přejmenovat jej na gs, případně změnit jeho název k .cfg souboru.
+do adresáře /usr/ghost je třeba umístit ghostscript [link](http://www.ghostscript.com/download/gsdnld.html) a přejmenovat jej na gs, případně změnit jeho název k .cfg souboru.
 
 
 
